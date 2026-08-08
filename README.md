@@ -1,4 +1,4 @@
-# Yoga Pose Classification and Feedback System
+# Yoga Pose Detection using MediaPipe and XGBoost
 
 A real-time yoga pose detection system using Computer Vision and Machine Learning that detects 5 yoga poses through a live webcam and provides instant joint-level feedback.
 
